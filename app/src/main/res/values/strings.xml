@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FORMA Studio</string>
+    <string name="widget_small">FORMA Studio · квадрат</string>
+    <string name="widget_wide">FORMA Studio · широкий</string>
+    <string name="wallpaper_label">FORMA Studio · живые обои</string>
+    <string name="wallpaper_description">Живые обои из ваших проектов FORMA Studio</string>
+</resources>
